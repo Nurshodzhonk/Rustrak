@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwindcss</title>
+    <link rel="stylesheet" href="./src/output.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body>
+    <header>
+        <div class="header-top py-5 border-b-2 border-[#FEC80B]">
+            <div class="container w-[80%] max-w-7xl my-0 mx-auto flex justify-between items-center">
+                <div class="flex gap-5 items-center">
+                    <img src="./images/logo.png" alt="logo">
+                    <span class="w-[167px] text-sm">производство и продажа автоспецтехники</span>
+                </div>
+
+                <div class="flex">
+                    <p class="w-[262px] text-sm"><b>Время работы.</b><br> Нижний Новгород ул. Торфяная, 35</p>
+                    <p class="w-[251px] text-sm">Для регионов: 8 (800) 77-77-210 Нижний Новгород: 8 (831) 225-00-55</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="header-bottom py-4">
+            <div class="container max-w-7xl w-[80%] mx-auto flex justify-between items-center">
+                <nav>
+                    <ul class="flex gap-10 items-center">
+                        <li><button class="bg-[#FEC80B] py-2 px-4 rounded">Каталог</button></li>
+                        <li><a class="font-normal font-fireSans" href="#">О нас</a></li>
+                        <li><a class="font-normal font-fireSans" href="#">Медиа</a></li>
+                        <li><a class="font-normal font-fireSans" href="#">Сервис</a></li>
+                        <li><a class="font-normal font-fireSans" href="#">Новости</a></li>
+                        <li><a class="font-normal font-fireSans" href="#">Контакты</a></li>
+                    </ul>
+                </nav>
+                <div class="flex items-center gap-4">
+                    <input class="border-[#FEC80B] border px-4 py-2 rounded-[40px] outline-none" type="search">
+                    <img src="./images/bucket.png" alt="bucket">
+                    <img src="./images/heart.png" alt="heart">
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <main>
+        <section class="hero mb-20"
+            style="background-image: url('./images/hero-bg.png'); background-size: cover; background-position: center; width: 100%; height: 566px;">
+            <div class="container w-[80%] max-w-7xl my-0 mx-auto">
+                <h1
+                    class="font-fireSans text-white font-extrabold text-[40px] leading-[120%] max-w-[452px] mb-4 pt-[139px]">
+                    Завод-производитель автоспецтехники</h1>
+                <p
+                    class="font-fireSans font-normal text-[18px] leading-[150%] tracking-[0%] max-w-[454px] text-white mb-14">
+                    ООО «РусТрак» — это компания, занимающаяся производством и поставкой специализированной
+                    техники и спецтранспорта</p>
+                <div class="btns flex gap-4">
+                    <button
+                        class="bg-[#FEC80B] px-[30px] py-[13px] rounded-[3px] font-fireSans text-[400] text-4 leading-[110.00000000000001%]">Открыть
+                        каталог</button>
+                    <button
+                        class="border-2 border-[#FEC80B] rounded-[4px] px-[30px] py-[13px] font-fireSans text-[400] text-4 leading-[110.00000000000001%] text-white">Заказать
+                        звонок</button>
+                </div>
+            </div>
+        </section>
+        <section class="category mb-[158px]">
+            <div class="container w-[80%] max-w-7xl my-0 mx-auto">
+                <h1 class="font-fireSans text-black text-[500] text-[42px] leading-[120%] mb-8">Категории</h1>
+                <div class="cards flex gap-6">
+                    <div
+                        class="card max-w-[312px] max-h-[338px] shadow-[0px_0px_24px_0px_#9696961F] px-[14px] py-[18px]">
+                        <h1 class="font-fireSans text-black text-[400] text-6 leading-[120%]">Автофургоны</h1>
+                        <p class="font-fireSans text-[#A1A1A1] text-[400] text-4 leading-[130%]">27 моделей</p>
+                        <img src="./images/furgon.png" alt="">
+                    </div>
+                    <div
+                        class="card max-w-[312px] max-h-[338px] shadow-[0px_0px_24px_0px_#9696961F] px-[14px] py-[18px]">
+                        <h1 class="font-fireSans text-black text-[400] text-6 leading-[120%]">Автофургоны</h1>
+                        <p class="font-fireSans text-[#A1A1A1] text-[400] text-4 leading-[130%]">27 моделей</p>
+                        <img src="./images/furgon.png" alt="">
+                    </div>
+                    <div
+                        class="card max-w-[312px] max-h-[338px] shadow-[0px_0px_24px_0px_#9696961F] px-[14px] py-[18px]">
+                        <h1 class="font-fireSans text-black text-[400] text-6 leading-[120%]">Автофургоны</h1>
+                        <p class="font-fireSans text-[#A1A1A1] text-[400] text-4 leading-[130%]">27 моделей</p>
+                        <img src="./images/furgon.png" alt="">
+                    </div>
+                    <div
+                        class="card max-w-[312px] max-h-[338px] shadow-[0px_0px_24px_0px_#9696961F] px-[14px] py-[18px]">
+                        <h1 class="font-fireSans text-black text-[400] text-6 leading-[120%]">Автофургоны</h1>
+                        <p class="font-fireSans text-[#A1A1A1] text-[400] text-4 leading-[130%]">27 моделей</p>
+                        <img src="./images/furgon.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="relative bg-white py-20 mb-40">
+            <img src="./images/furgons.png" alt="грузовики"
+                class="absolute top-0 right-0 w-1/2 h-full object-contain z-0 pointer-events-none" />
+            <div class="container mx-auto px-6 relative z-10">
+                <div class="max-w-[60%]">
+                    <h1 class="font-[Fira_Sans] font-medium text-[48px] leading-[120%] tracking-[0%] text-black mb-6">
+                        О компании <span class="text-[#FEC80B]">Рустрак</span>
+                    </h1>
+                    <p class="font-[Fira_Sans] font-normal text-[20px] leading-[150%] tracking-[0%] text-black mb-10">
+                        Наша компания не случайно занимает лидирующие позиции на рынке спецтехники: каждый день мы
+                        вносим свой вклад в развитие отечественного автопрома и укрепление российской экономики.
+                        <br><br>
+                        Наша компания снискала признание среди крупнейших отечественных корпораций и государственных
+                        структур, став поставщиком спецтехники для таких гигантов, как Газпром, Росатом, Россети, РСК
+                        «МИГ» и других.
+                    </p>
+                    <button
+                        class="bg-[#FEC80B] text-black font-[Fira_Sans] font-normal text-[18px] leading-[110%] tracking-[0%] px-10 py-4 rounded-[6px] shadow-[0px_0px_24px_0px_#9696961F] z-20 relative">
+                        Подробнее
+                    </button>
+                </div>
+            </div>
+        </section>
+        <section class="worked bg-[#FEC80B]">
+            <div class="container w-[80%] max-w-7xl my-0 mx-auto flex items-center justify-between gap-34">
+                <div class="card py-[65px]">
+                    <h1 class="font-fireSans text-[500] text-[100px] leading-[100%] uppercase">5</h1>
+                    <h1 class="font-fireSans text-[500] text-[32px] leading-[100%] mb-6">лет</h1>
+                    <p class="font-fireSans max-w-[312px] text-[400] text-[18px] leading-[150%]">За 5 лет своей
+                        деятельности ООО «РусТрак» превратилось в крупное предприятие по производству и
+                        продаже специальной техники</p>
+                </div>
+                <div class="card">
+                    <h1 class="font-fireSans text-[500] text-[100px] leading-[100%] uppercase">95</h1>
+                    <h1 class="font-fireSans text-[500] text-[32px] leading-[100%] mb-6">субъектов</h1>
+                    <p class="font-fireSans max-w-[312px] text-[400] text-[18px] leading-[150%]">Мы обеспечили 95
+                        субъектов РФ надежной техникой коммерческого и специализированного предназначения</p>
+                </div>
+                <div class="card">
+                    <h1 class="font-fireSans text-[500] text-[100px] leading-[100%] uppercase">10</h1>
+                    <h1 class="font-fireSans text-[500] text-[32px] leading-[100%] mb-6">концернов</h1>
+                    <p class="font-fireSans max-w-[312px] text-[400] text-[18px] leading-[150%]">ООО «РусТрак» дорожит
+                        доверием автопрома, которое подтверждено дилерскими полномочиями от 10 лидирующих концернов</p>
+                </div>
+            </div>
+        </section>
+        <section class="products mt-[156px] bg-[#F9F9F9] mb-[179px] pb-[56px]">
+            <div class="container w-[90%] max-w-7xl my-0 mx-auto">
+                <h1 class="font-fireSans font-medium text-[48px] leading-[120%] tracking-[0%] text-black mb-6">
+                    Рекомендуемая продукция</h1>
+                <div class="cards flex items-center justify-between gap-6">
+                    <div class="card w-[312px] h-auto bg-white">
+                        <img src="./images/furgon-img.png" alt="" class="mb-4">
+                        <p
+                            class="font-fireSans font-normal text-[18px] leading-[120%] tracking-[0%] align-middle mb-[14px]">
+                            HYUNDAI HD 78 c промтоварным фургоном</p>
+                        <p
+                            class="font-fireSans font-medium text-[22px] leading-[120%] tracking-[0%] align-middle mb-[11px]">
+                            от 352 000₽</p>
+                        <div class="flex gap-5 items-center">
+                            <button
+                                class="bg-[#FEC80B] rounded-[4px] font-fireSans font-normal text-[16px] leading-[110%] tracking-[0%] text-black py-[13px] px-[31px]">Подробнее</button>
+                            <p
+                                class="text-[#A1A1A1] font-fireSans font-normal text-[16px] leading-[110%] tracking-[0%]">
+                                Получить КП</p>
+                        </div>
+                    </div>
+                    <div class="card w-[312px] h-auto bg-white">
+                        <img src="./images/furgon-img.png" alt="" class="mb-4">
+                        <p
+                            class="font-fireSans font-normal text-[18px] leading-[120%] tracking-[0%] align-middle mb-[14px]">
+                            HYUNDAI HD 78 c промтоварным фургоном</p>
+                        <p
+                            class="font-fireSans font-medium text-[22px] leading-[120%] tracking-[0%] align-middle mb-[11px]">
+                            от 352 000₽</p>
+                        <div class="flex gap-5 items-center">
+                            <button
+                                class="bg-[#FEC80B] rounded-[4px] font-fireSans font-normal text-[16px] leading-[110%] tracking-[0%] text-black py-[13px] px-[31px]">Подробнее</button>
+                            <p
+                                class="text-[#A1A1A1] font-fireSans font-normal text-[16px] leading-[110%] tracking-[0%]">
+                                Получить КП</p>
+                        </div>
+                    </div>
+                    <div class="card w-[312px] h-auto bg-white">
+                        <img src="./images/furgon-img.png" alt="" class="mb-4">
+                        <p
+                            class="font-fireSans font-normal text-[18px] leading-[120%] tracking-[0%] align-middle mb-[14px]">
+                            HYUNDAI HD 78 c промтоварным фургоном</p>
+                        <p
+                            class="font-fireSans font-medium text-[22px] leading-[120%] tracking-[0%] align-middle mb-[11px]">
+                            от 352 000₽</p>
+                        <div class="flex gap-5 items-center">
+                            <button
+                                class="bg-[#FEC80B] rounded-[4px] font-fireSans font-normal text-[16px] leading-[110%] tracking-[0%] text-black py-[13px] px-[31px]">Подробнее</button>
+                            <p
+                                class="text-[#A1A1A1] font-fireSans font-normal text-[16px] leading-[110%] tracking-[0%]">
+                                Получить КП</p>
+                        </div>
+                    </div>
+                    <div class="card w-[312px] h-auto bg-white">
+                        <img src="./images/furgon-img.png" alt="" class="mb-4">
+                        <p
+                            class="font-fireSans font-normal text-[18px] leading-[120%] tracking-[0%] align-middle mb-[14px]">
+                            HYUNDAI HD 78 c промтоварным фургоном</p>
+                        <p
+                            class="font-fireSans font-medium text-[22px] leading-[120%] tracking-[0%] align-middle mb-[11px]">
+                            от 352 000₽</p>
+                        <div class="flex gap-5 items-center">
+                            <button
+                                class="bg-[#FEC80B] rounded-[4px] font-fireSans font-normal text-[16px] leading-[110%] tracking-[0%] text-black py-[13px] px-[31px]">Подробнее</button>
+                            <p
+                                class="text-[#A1A1A1] font-fireSans font-normal text-[16px] leading-[110%] tracking-[0%]">
+                                Получить КП</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="news mb-32">
+            <div class="container w-[90%] max-w-7xl my-0 mx-auto">
+                <h1 class="font-fireSans font-medium text-[48px] leading-[120%] tracking-[0%] text-black mb-8">
+                    Новости</h1>
+                <div class="cards flex items-center gap-6 justify-between">
+                    <div class="card w-[312px] h-[361px]">
+                        <img src="./images/kamaz.jpg" alt="" class="mb-4 w-full h-auto object-cover">
+                        <p class="font-fireSans font-normal text-[16px] leading-[130%] mb-[4px]">15.06.2021</p>
+                        <p class="font-fireSans font-medium text-[18px] leading-[130%] mb-[35px]">КАМАЗ готовит
+                            конкурента ГАЗели и Валдая (первые ФОТО)</p>
+                        <p class="font-fireSans font-normal text-[18px] text-[#A1A1A1] pb-[22px]">Подробнее</p>
+                    </div>
+                    <div class="card w-[312px] h-[361px]">
+                        <img src="./images/kamaz.jpg" alt="" class="mb-4 w-full h-auto object-cover">
+                        <p class="font-fireSans font-normal text-[16px] leading-[130%] mb-[4px]">15.06.2021</p>
+                        <p class="font-fireSans font-medium text-[18px] leading-[130%] mb-[35px]">КАМАЗ готовит
+                            конкурента ГАЗели и Валдая (первые ФОТО)</p>
+                        <p class="font-fireSans font-normal text-[18px] text-[#A1A1A1] pb-[22px]">Подробнее</p>
+                    </div>
+                    <div class="card w-[312px] h-[361px]">
+                        <img src="./images/kamaz.jpg" alt="" class="mb-4 w-full h-auto object-cover">
+                        <p class="font-fireSans font-normal text-[16px] leading-[130%] mb-[4px]">15.06.2021</p>
+                        <p class="font-fireSans font-medium text-[18px] leading-[130%] mb-[35px]">КАМАЗ готовит
+                            конкурента ГАЗели и Валдая (первые ФОТО)</p>
+                        <p class="font-fireSans font-normal text-[18px] text-[#A1A1A1] pb-[22px]">Подробнее</p>
+                    </div>
+                    <div class="card w-[312px] h-[361px]">
+                        <img src="./images/kamaz.jpg" alt="" class="mb-4 w-full h-auto object-cover">
+                        <p class="font-fireSans font-normal text-[16px] leading-[130%] mb-[4px]">15.06.2021</p>
+                        <p class="font-fireSans font-medium text-[18px] leading-[130%] mb-[35px]">КАМАЗ готовит
+                            конкурента ГАЗели и Валдая (первые ФОТО)</p>
+                        <p class="font-fireSans font-normal text-[18px] text-[#A1A1A1] pb-[22px]">Подробнее</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="brand mb-[143px]">
+            <div class="container w-[90%] max-w-7xl my-0 mx-auto">
+                <img src="./images/brand.png" alt="">
+            </div>
+        </section>
+        <section class="vopros bg-[#F2F2F2] py-[60px]">
+            <div class="container w-[90%] max-w-7xl my-0 mx-auto">
+                <h1 class="font-fireSans font-medium text-[42px] leading-[120%] tracking-[0] mb-[4px]">ОСТАЛИСЬ ВОПРОСЫ?
+                </h1>
+                <p class="font-fireSans font-normal text-[18px] leading-[150%] tracking-[0] mb-[38px]">Оставьте свои
+                    контактные данные, и мы презвоним вам в ближайшее время</p>
+                <div class="inputs flex gap-[19px] items-center mb-[18px]">
+                    <div class="input">
+                        <p
+                            class="font-fireSans font-normal text-[14px] leading-[110%] tracking-[0] align-middle mb-[4px]">
+                            Имя</p>
+                        <input type="text" placeholder="Иван Иванов"
+                            class="border-1 rounded-[4px] py-3 pr-[182px] pl-[13px] border-opacity-50">
+                    </div>
+                    <div class="input">
+                        <p
+                            class="font-fireSans font-normal text-[14px] leading-[110%] tracking-[0] align-middle mb-[4px]">
+                            Телефон</p>
+                        <input type="text" placeholder="+998"
+                            class="border-1 rounded-[4px] py-3 pr-[182px] pl-[13px] border-opacity-50 mr-[19px]">
+                        <button
+                            class="bg-[#FEC80B] rounded-[4px] font-fireSans font-normal text-[16px] leading-[110%] tracking-[0] text-center py-[13px] px-[30px]">Открыть
+                            Каталог</button>
+                    </div>
+                </div>
+                <p class="font-fireSans font-normal text-[14px] leading-[110%] tracking-[0] text-[#A1A1A1]">Нажимая на
+                    кнопку отправить Вы соглашаетесь на обработку Ваших персональных данных компание ООО «Рустрак»</p>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-black text-[#A1A1A1] py-16">
+        <div class="info">
+            <div class="container w-[90%] max-w-7xl my-0 mx-auto flex items-center justify-between">
+                <div class="flex-col gap-2">
+                    <p>Тел/факс: 8(831) 225-00-55</p>
+                    <p>Email: info@rtrf.ru</p>
+                    <p class="mb-4">Нижний Новгород, ул. Торфяная, 35</p>
+                    <button class="mb-[55px] bg-[#FEC80B] rounded-[4px] text-black py-[13px] px-[30px] font-fireSans font-normal text-[16px] leading-[110%] tracking-[0%] text-center">Заказать звонок</button>
+                    <p>2009 - 2021 © Rus - Trucks <br>
+                        Информация на сайте не является публичной офертой и носит <br> исключительно информационный характер <br><br>
+                        
+                        Разработка R-top</p>
+                </div>
+                <div class="uls flex items-center justify-between gap-[102px]">
+                    <ul>
+                        <li class="font-firesans font-medium text-[16px] leading-[130%] tracking-[0%] align-middle mb-4">Название блока</li>
+                        <li class="font-firesans font-normal text-[14px] leading-[110%] tracking-[0%] align-middle mb-[13px]">Категории</li>
+                        <li class="font-firesans font-normal text-[14px] leading-[110%] tracking-[0%] align-middle mb-[13px]">Каталог</li>
+                        <li class="font-firesans font-normal text-[14px] leading-[110%] tracking-[0%] align-middle mb-[13px]">Избранное</li>
+                        <li class="font-firesans font-normal text-[14px] leading-[110%] tracking-[0%] align-middle mb-[13px]">О Компании</li>
+                        <li class="font-firesans font-normal text-[14px] leading-[110%] tracking-[0%] align-middle mb-[13px]">Вакансии</li>
+                    </ul>
+                    <ul>
+                        <li class="font-firesans font-medium text-[16px] leading-[130%] tracking-[0%] align-middle mb-4">Название блока</li>
+                        <li class="font-firesans font-normal text-[14px] leading-[110%] tracking-[0%] align-middle mb-[13px]">Категории</li>
+                        <li class="font-firesans font-normal text-[14px] leading-[110%] tracking-[0%] align-middle mb-[13px]">Каталог</li>
+                        <li class="font-firesans font-normal text-[14px] leading-[110%] tracking-[0%] align-middle mb-[13px]">Избранное</li>
+                        <li class="font-firesans font-normal text-[14px] leading-[110%] tracking-[0%] align-middle mb-[13px]">О Компании</li>
+                        <li class="font-firesans font-normal text-[14px] leading-[110%] tracking-[0%] align-middle mb-[13px]">Вакансии</li>
+                    </ul>
+                    <ul>
+                        <li class="font-firesans font-medium text-[16px] leading-[130%] tracking-[0%] align-middle mb-4">Название блока</li>
+                        <li class="font-firesans font-normal text-[14px] leading-[110%] tracking-[0%] align-middle mb-[13px]">Категории</li>
+                        <li class="font-firesans font-normal text-[14px] leading-[110%] tracking-[0%] align-middle mb-[13px]">Каталог</li>
+                        <li class="font-firesans font-normal text-[14px] leading-[110%] tracking-[0%] align-middle mb-[13px]">Избранное</li>
+                        <li class="font-firesans font-normal text-[14px] leading-[110%] tracking-[0%] align-middle mb-[13px]">О Компании</li>
+                        <li class="font-firesans font-normal text-[14px] leading-[110%] tracking-[0%] align-middle mb-[13px]">Вакансии</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
